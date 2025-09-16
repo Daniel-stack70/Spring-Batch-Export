@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: household-batch
+    #file-location: file:data/input/household-living-costs-2024.csv
+    file-location: file:data/input/test.csv
+    file-destination: file:data/processed/
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/hlpi_db
+    username: root
+    password: admin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  batch:
+    initialize-schema: always
+

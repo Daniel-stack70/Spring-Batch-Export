@@ -1,0 +1,12 @@
+hlpi_name,     series_ref,quarter,hlpi,nzhec,nzhec_name,nzhec_short,level,index,change.q,change.a
+All households,HPIQ.SALL01,2008Q2,allhh,1,Food,Food,group,870,NA,NA
+All households,HPIQ.SALL01,2008Q3,allhh,1,Food,Food,group,903,3.8,NA
+All households,HPIQ.SALL01,2008Q4,allhh,1,Food,Food,group,918,1.7,NA
+All households,HPIQ.SALL01,2009Q1,allhh,1,Food,Food,group,927,1,NA
+All households,HPIQ.SALL01,2009Q2,allhh,1,Food,Food,group,935,0.9,7.5
+All households,HPIQ.SALL01,2009Q3,allhh,1,Food,Food,group,949,1.5,5.1
+All households,HPIQ.SALL01,2009Q4,allhh,1,Food,Food,group,929,-2.1,1.2
+All households,HPIQ.SALL01,2010Q1,allhh,1,Food,Food,group,938,1,1.2
+All households,HPIQ.SALL01,2010Q2,allhh,1,Food,Food,group,929,-1,-0.6
+All households,HPIQ.SALL01,2010Q3,allhh,1,Food,Food,group,952,2.5,0.3
+All households,HPIQ.SALL01,2010Q4,allhh,1,Food,Food,group,974,2.3,4.8
